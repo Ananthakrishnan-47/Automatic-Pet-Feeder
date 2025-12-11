@@ -118,7 +118,7 @@ Transmits ASCII messages for state debugging and monitoring.
 
 | Parameter | Description | Location |
 |-----------|-------------|----------|
-| Feeding cooldown (ms) | Prevents repeated feeding | `main.c` |
+| Feeding cooldown (ms) | Prevents repeated feeding | `code.c` |
 | Ultrasonic threshold | Detection distance for pet | `getDistance()` |
 | FSR thresholds | Bowl empty / full logic | `getFSRState()` |
 | Motor PWM duty | Feed amount control | `TIM1->CCR1` |
